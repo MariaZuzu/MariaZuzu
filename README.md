@@ -24,7 +24,7 @@
 
 ### Мои проекты:
 
-[sushiwok.ru](https://github.com/MariaZuzu/sushiwok_ui_tests) -  демо-проект UI автотестирования сайта [spb.sushiwok.ru/](https://spb.sushiwok.ru/)
+[sushiwok.ru](https://github.com/MariaZuzu/sushiwok_ui_tests) -  демо-проект UI автотестирования сайта [spb.sushiwok.ru](https://spb.sushiwok.ru/)
 
 #    
 ###  
