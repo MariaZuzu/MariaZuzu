@@ -24,7 +24,7 @@
 
 ### Мои проекты:
 
-[![Readme Card]([https://github.com/MariaZuzu/sushiwok_ui_tests]) [![Readme Card]([https://github.com/MariaZuzu/book-club-tests])
+[sushiwok.ru](https://github.com/MariaZuzu/sushiwok_ui_tests) -  демо-проект UI автотестирования сайта [https://spb.sushiwok.ru/]
 
 #    
 ###  
