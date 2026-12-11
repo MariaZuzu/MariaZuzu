@@ -22,6 +22,7 @@
 <a href="https://www.atlassian.com/software/jira"><img alt="Jira" height="50" src="images/icons/Jira.png" width="50"/></a>  
 </div>
 
+
 ### Мои проекты:
 
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MariaZuzu&repo=sushiwok_ui_tests&theme=shadow_red)]([https://github.com/MariaZuzu/sushiwok_ui_tests]) [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=tarabne&repo=fw_reqres_api_tests&theme=shadow_green)](https://github.com/tarabne/fw_reqres_api_tests)
